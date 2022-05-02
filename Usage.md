@@ -6,7 +6,7 @@ From there, just type the name (or simply the first letter) of the operation you
 ## The add operation
 The add operation allows you to add a new alias. It will ask for the **alias name** and the **command** you want to associate your alias with.
 <br>
-For instance, in the alias **ll='ls -l'**, **ll** would be the **alias name** and *ls -l** would be the **command**.
+For instance, in the alias **ll='ls -l'**, **ll** would be the **alias name** and **ls -l** would be the **command**.
 <br>
 After filling in the requested information and giving the confirmation to proceed, the new alias will automatically be added to your .bashrc file (after being backuped).
 <br>
