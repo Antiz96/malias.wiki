@@ -21,6 +21,9 @@ Launch the "list" operation which prints the list of your current aliases.
 ### -d, --delete
 Launch the "delete" operation which allows you to delete an alias.
 
+### -v, --version
+Print the current version.
+
 ### -h, --help
 Print the help.
 
